@@ -342,5 +342,9 @@
     {
         "name": "Special_When_Lit_2026-11-29_Diner.json",
         "path": "json/Special_When_Lit_2026-11-29_Diner.json"
+    },
+    {
+        "name": "Thursday_Throwdown_2026-12-03_Earthshaker.json",
+        "path": "json/Thursday_Throwdown_2026-12-03_Earthshaker.json"
     }
 ]
