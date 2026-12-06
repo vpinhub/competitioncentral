@@ -1,0 +1,335 @@
+{
+    "competition": "Special_When_Lit",
+    "date_exported": "2026-12-06T18:57:29.949574+00:00",
+    "period": "11/29/2026 - 12/6/2026",
+    "table": "Hollywood Heat",
+    "awards": {
+        "winner": "Autobott",
+        "fast_draw": "shelshlock",
+        "fast_draw_detail": "First Entry",
+        "sharpshooter": "And the Oscar goes to...",
+        "sharpshooter_detail": "Top Average",
+        "most_improved": "TheEternalGremmie",
+        "most_improved_detail": "Gap: +3,791,570",
+        "comeback_kid": "Autobott",
+        "comeback_kid_detail": "Gain: +3,565,100",
+        "most_played": "shelshlock",
+        "most_played_detail": "4 Games",
+        "burns_award": "Arthur Crockett",
+        "burns_award_detail": "Excellent!",
+        "wooden_spoon": "Arthur Crockett",
+        "wooden_spoon_detail": "I'm a lumberjack!",
+        "price_is_right": "lminimart",
+        "price_is_right_detail": "Closest to Autobott",
+        "billionaire": null,
+        "billionaire_detail": "Score > 1,000,000,000",
+        "nice_award": null,
+        "nice_award_detail": "Nice!"
+    },
+    "results": [
+        {
+            "name": "Autobott",
+            "scores": [
+                5001850,
+                5001850,
+                1436750
+            ],
+            "rawEntries": [
+                {
+                    "val": 1436750,
+                    "time": 1796550317000.0
+                },
+                {
+                    "val": 5001850,
+                    "time": 1796550811000.0
+                },
+                {
+                    "val": 5001850,
+                    "time": 1796550871000.0
+                }
+            ],
+            "high": 5001850,
+            "low": 1436750,
+            "total": 11440450,
+            "avg": 3813483.3333333335,
+            "comebackGrowth": 3565100,
+            "improvementGap": 3565100
+        },
+        {
+            "name": "lminimart",
+            "scores": [
+                4926020,
+                3521400
+            ],
+            "rawEntries": [
+                {
+                    "val": 3521400,
+                    "time": 1796067801000.0
+                },
+                {
+                    "val": 4926020,
+                    "time": 1796068778000.0
+                }
+            ],
+            "high": 4926020,
+            "low": 3521400,
+            "total": 8447420,
+            "avg": 4223710.0,
+            "comebackGrowth": 1404620,
+            "improvementGap": 1404620
+        },
+        {
+            "name": "And the Oscar goes to...",
+            "scores": [
+                4589150
+            ],
+            "rawEntries": [
+                {
+                    "val": 4589150,
+                    "time": 1796462154000.0
+                }
+            ],
+            "high": 4589150,
+            "low": 4589150,
+            "total": 4589150,
+            "avg": 4589150.0,
+            "comebackGrowth": 0,
+            "improvementGap": 0
+        },
+        {
+            "name": "TOMMY JAX",
+            "scores": [
+                4428640,
+                1262500
+            ],
+            "rawEntries": [
+                {
+                    "val": 1262500,
+                    "time": 1795974673000.0
+                },
+                {
+                    "val": 4428640,
+                    "time": 1796406749000.0
+                }
+            ],
+            "high": 4428640,
+            "low": 1262500,
+            "total": 5691140,
+            "avg": 2845570.0,
+            "comebackGrowth": 3166140,
+            "improvementGap": 3166140
+        },
+        {
+            "name": "shelshlock",
+            "scores": [
+                4117390,
+                3447700,
+                2002450,
+                1442140
+            ],
+            "rawEntries": [
+                {
+                    "val": 1442140,
+                    "time": 1795959326000.0
+                },
+                {
+                    "val": 2002450,
+                    "time": 1796001871000.0
+                },
+                {
+                    "val": 3447700,
+                    "time": 1796089512000.0
+                },
+                {
+                    "val": 4117390,
+                    "time": 1796349588000.0
+                }
+            ],
+            "high": 4117390,
+            "low": 1442140,
+            "total": 11009680,
+            "avg": 2752420.0,
+            "comebackGrowth": 2675250,
+            "improvementGap": 2675250
+        },
+        {
+            "name": "TheEternalGremmie",
+            "scores": [
+                4005660,
+                814540,
+                214090
+            ],
+            "rawEntries": [
+                {
+                    "val": 214090,
+                    "time": 1795970470000.0
+                },
+                {
+                    "val": 4005660,
+                    "time": 1795971218000.0
+                },
+                {
+                    "val": 814540,
+                    "time": 1795971218000.0
+                }
+            ],
+            "high": 4005660,
+            "low": 214090,
+            "total": 5034290,
+            "avg": 1678096.6666666667,
+            "comebackGrowth": 600450,
+            "improvementGap": 3791570
+        },
+        {
+            "name": "Wileywade",
+            "scores": [
+                3582510,
+                3089260
+            ],
+            "rawEntries": [
+                {
+                    "val": 3089260,
+                    "time": 1796072600000.0
+                },
+                {
+                    "val": 3582510,
+                    "time": 1796148585000.0
+                }
+            ],
+            "high": 3582510,
+            "low": 3089260,
+            "total": 6671770,
+            "avg": 3335885.0,
+            "comebackGrowth": 493250,
+            "improvementGap": 493250
+        },
+        {
+            "name": "Paladin",
+            "scores": [
+                2839670,
+                1705080,
+                1450040
+            ],
+            "rawEntries": [
+                {
+                    "val": 1450040,
+                    "time": 1795960099000.0
+                },
+                {
+                    "val": 2839670,
+                    "time": 1795978853000.0
+                },
+                {
+                    "val": 1705080,
+                    "time": 1795978854000.0
+                }
+            ],
+            "high": 2839670,
+            "low": 1450040,
+            "total": 5994790,
+            "avg": 1998263.3333333333,
+            "comebackGrowth": 255040,
+            "improvementGap": 1389630
+        },
+        {
+            "name": "Midrik",
+            "scores": [
+                2394870,
+                739450
+            ],
+            "rawEntries": [
+                {
+                    "val": 739450,
+                    "time": 1795985132000.0
+                },
+                {
+                    "val": 2394870,
+                    "time": 1796428124000.0
+                }
+            ],
+            "high": 2394870,
+            "low": 739450,
+            "total": 3134320,
+            "avg": 1567160.0,
+            "comebackGrowth": 1655420,
+            "improvementGap": 1655420
+        },
+        {
+            "name": "Gordonbot9000",
+            "scores": [
+                1475990
+            ],
+            "rawEntries": [
+                {
+                    "val": 1475990,
+                    "time": 1796334113000.0
+                }
+            ],
+            "high": 1475990,
+            "low": 1475990,
+            "total": 1475990,
+            "avg": 1475990.0,
+            "comebackGrowth": 0,
+            "improvementGap": 0
+        },
+        {
+            "name": "McKrillRoy",
+            "scores": [
+                994320
+            ],
+            "rawEntries": [
+                {
+                    "val": 994320,
+                    "time": 1796225723000.0
+                }
+            ],
+            "high": 994320,
+            "low": 994320,
+            "total": 994320,
+            "avg": 994320.0,
+            "comebackGrowth": 0,
+            "improvementGap": 0
+        },
+        {
+            "name": "Arthur Crockett",
+            "scores": [
+                804510,
+                194240
+            ],
+            "rawEntries": [
+                {
+                    "val": 194240,
+                    "time": 1795974241000.0
+                },
+                {
+                    "val": 804510,
+                    "time": 1796130425000.0
+                }
+            ],
+            "high": 804510,
+            "low": 194240,
+            "total": 998750,
+            "avg": 499375.0,
+            "comebackGrowth": 610270,
+            "improvementGap": 610270
+        },
+        {
+            "name": "cylemmulo",
+            "scores": [
+                650840
+            ],
+            "rawEntries": [
+                {
+                    "val": 650840,
+                    "time": 1796031020000.0
+                }
+            ],
+            "high": 650840,
+            "low": 650840,
+            "total": 650840,
+            "avg": 650840.0,
+            "comebackGrowth": 0,
+            "improvementGap": 0
+        }
+    ]
+}
